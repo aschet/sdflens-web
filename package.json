@@ -26,7 +26,7 @@
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.1.1",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "gltf-validator": "^2.0.0-dev.3.10",
     "happy-dom": "^21.0.4",
     "prettier": "^3.10.1",
