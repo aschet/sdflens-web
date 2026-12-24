@@ -474,7 +474,7 @@ function renderInfo(): void {
   }
 }
 
-const isHidden = (id: string): boolean => $(id).hidden;
+const isHidden = (id: string): boolean => Boolean($(id).hidden);
 
 const PANELS = {
   display: 'displayButton',
