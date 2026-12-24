@@ -25,7 +25,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@vitest/coverage-v8": "^5.1.1",
-    "eslint": "^10.15.0",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "gltf-validator": "^2.0.0-dev.3.10",
     "happy-dom": "^21.0.4",
