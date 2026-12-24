@@ -8,6 +8,15 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    groups:
+      # vitest and its coverage provider require the exact same version.
+      vitest:
+        patterns: ['vitest', '@vitest/*']
+    ignore:
+      # typescript-eslint supports TypeScript below 6.1. Raise this together
+      # with typescript-eslint.
+      - dependency-name: typescript
+        versions: ['>=6.1']
   - package-ecosystem: github-actions
     directory: /
     schedule:
